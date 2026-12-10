@@ -221,3 +221,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Dữ liệu nghiên cứu (lớn, tải lại bằng scripts/)
+data/

@@ -1,0 +1,354 @@
+{
+  "meta": {
+    "id": "mau_01",
+    "loai": "xep_hang+chon_buoc+hint (một mô hình)",
+    "nguon_cau_hoi": "người dùng cung cấp; chưa đối chiếu với bộ eval",
+    "nhan": {
+      "trang_thai": "viết tay bởi trợ lý, CHƯA có người kiểm",
+      "canh_bao": "Hạng 1 là cách đọc của người viết dựa trên bản ghi, chưa xác minh pháp lý; 1.013978 là đối thủ gần nhất."
+    },
+    "cat_ngu_canh": {
+      "step_chars": 1800,
+      "doc_chars": 300,
+      "max_docs": 8,
+      "so_ung_vien": 5
+    },
+    "kiem_tra_tu_dong": "mọi trích dẫn trong ngu_canh và hint.dan_chung có nguyên văn trong câu hỏi/ứng viên"
+  },
+  "system": "Bạn là trợ lý dịch vụ công. Chỉ dựa vào các ứng viên được cung cấp. Với mỗi câu hỏi: tách sự thật then chốt khỏi chi tiết kể chuyện, xếp hạng ứng viên, chọn hành động (tra_loi | hoi_lai | tu_choi) và bước, rồi trả lời từng ý hỏi. Mọi dẫn chứng phải chép NGUYÊN VĂN từ câu hỏi hoặc từ ứng viên; không có căn cứ thì nói rõ là không có. Chỉ trả về JSON.",
+  "dau_vao": {
+    "cau_hoi": "Ngày 4/9/1999, em tôi nhận chuyển nhượng quyền sử dụng 204 m2 đất thổ cư từ thửa đất gốc có diện tích 374 m2 của người hàng xóm. Việc chuyển nhượng được thực hiện theo quy định tại Nghị định số 17/1999/NĐ-CP. Hợp đồng chuyển quyền sử dụng đất đã được Chủ tịch UBND cấp huyện ký và đóng dấu xác nhận hợp pháp cùng ngày 4/9/1999. Tại thời điểm chuyển nhượng năm 1999, Nhà nước chưa có quy định cụ thể về tách thửa, hợp thửa đất. Hợp đồng chuyển nhượng chỉ ghi tên cá nhân người hàng xóm, trong khi Giấy chứng nhận quyền sử dụng đất gốc lại cấp cho Hộ gia đình người hàng xóm đó. Diện tích còn lại của thửa đất gốc, người hàng xóm đã tặng cho con và nộp lại bản gốc Giấy chứng nhận quyền sử dụng đất khi UBND cấp huyện cấp Giấy chứng nhận quyền sử dụng đất mới cho người con vào năm 2006. Người chuyển nhượng (người hàng xóm) đã qua đời từ lâu. Nay em tôi có nhu cầu đăng ký, cấp Giấy chứng nhận quyền sử dụng đất đối với diện tích 204 m2 đã nhận chuyển nhượng hợp pháp từ năm 1999 nhưng đang gặp vướng mắc do không còn bản gốc Giấy chứng nhận quyền sử dụng đất của thửa đất ban đầu và người chuyển nhượng đã mất. Tôi xin hỏi, trường hợp này em tôi phải chuẩn bị hồ sơ theo thủ tục nào? Cần những loại giấy tờ gì để thực hiện thủ tục? Cơ quan nào có thẩm quyền giải quyết hồ sơ cấp Giấy chứng nhận quyền sử dụng đất trong trường hợp này? Việc người chuyển nhượng (người hàng xóm) đã chết và Giấy chứng nhận quyền sử dụng đất gốc cấp cho Hộ gia đình thì thủ tục cấp Giấy chứng nhận quyền sử dụng đất của em tôi có bị ảnh hưởng hay liên quan đến quyền thừa kế của các thành viên trong gia đình người hàng xóm hay không?",
+    "ung_vien": [
+      {
+        "ma": "1.012784",
+        "ten": "Tách thửa hoặc hợp thửa đất.",
+        "cap": "tỉnh",
+        "co_quan_thuc_hien": "Văn phòng đăng ký đất đai, Chi nhánh Văn phòng đăng ký đất đai",
+        "thoi_han": "trực tuyến 12 ngày làm việc; bưu chính 12 ngày làm việc; trực tiếp 22 ngày làm việc",
+        "ho_so": [
+          "(5) Bản vẽ tách thửa đất, hợp thửa đất lập theo Mẫu số 22 ban hành kèm theo Nghị định số 151/2025/NĐ-CP. (bản sao: 1)",
+          "(1) Đơn đề nghị tách thửa đất, hợp thửa đất theo Mẫu số 21 ban hành kèm theo Nghị định số 151/2025/NĐ-CP. (bản chính: 1)",
+          "(4) Các văn bản của cơ quan có thẩm quyền có thể hiện nội dung tách thửa đất, hợp thửa đất (nếu có). (bản sao: 1)",
+          "(3) Giấy chứng nhận đã cấp hoặc bản sao Giấy chứng nhận đã cấp kèm bản gốc để đối chiếu hoặc nộp bản sao có công chứng, chứng thực; (bản sao: 1)"
+        ],
+        "cac_buoc": [
+          {
+            "so": 1,
+            "noi_dung": "Người sử dụng đất nộp hồ sơ đến một trong các địa điểm trên địa bàn cấp tỉnh: Trung tâm Phục vụ hành chính công hoặc Văn phòng đăng ký đất đai hoặc Chi nhánh Văn phòng đăng ký đất đai. Khi nộp hồ sơ, người yêu cầu đăng ký được lựa chọn nộp bản sao giấy tờ và xuất trình bản chính để cán bộ tiếp nhận hồ sơ kiểm tra đối chiếu hoặc nộp bản chính giấy tờ hoặc nộp bản sao giấy tờ đã có công chứng hoặc chứng thực; trường hợp nộp hồ sơ theo hình thức trực tuyến thì hồ sơ nộp phải được số hóa từ bản chính hoặc bản sao giấy tờ đã được công chứng, chứng thực. Đối với trường hợp thực hiện xác nhận thay đổi trên Giấy chứng nhận đã cấp thì người yêu cầu đăng ký nộp bản gốc Giấy chứng nhận đã cấp. Trường hợp nộp bản sao hoặc bản số hóa các loại giấy tờ thì khi nhận kết quả giải quyết thủ tục hành chính người yêu cầu đăng ký phải nộp bản chính các giấy tờ thuộc thành phần hồ sơ theo quy định, trừ các giấy tờ là giấy phép xây dựng, quyết định phê duyệt dự án đầu tư, quyết định đầu tư, giấy phép đầu tư, giấy chứng nhận đầu tư, quyết định phê duyệt hoặc quyết định phê duyệt điều chỉnh quy hoạch xây dựng chi tiết, bản đồ điều chỉnh quy hoạch xây dựng chi tiết."
+          },
+          {
+            "so": 2,
+            "noi_dung": "Cơ quan tiếp nhận hồ sơ thực hiện: - Kiểm tra tính đầy đủ của thành phần hồ sơ và cấp Giấy tiếp nhận hồ sơ và hẹn trả kết quả. Trường hợp chưa đầy đủ thành phần hồ sơ thì trả hồ sơ kèm Phiếu yêu cầu bổ sung, hoàn thiện hồ sơ để người yêu cầu đăng ký hoàn thiện, bổ sung theo quy định. - Trường hợp Trung tâm Phục vụ hành chính công tiếp nhận hồ sơ thì chuyển hồ sơ đến Văn phòng đăng ký đất đai, Chi nhánh Văn phòng đăng ký đất đai."
+          },
+          {
+            "so": 3,
+            "noi_dung": "Văn phòng đăng ký đất đai, Chi nhánh Văn phòng đăng ký đất đai thực hiện: - Kiểm tra hồ sơ, thông tin về người sử dụng đất, ranh giới, diện tích, loại đất của các thửa đất trên hồ sơ lưu trữ. - Đối chiếu quy định tại Điều 220 của Luật Đất đai để xác định điều kiện tách thửa đất, hợp thửa đất: a) Trường hợp hồ sơ không đủ điều kiện tách thửa đất, hợp thửa đất hoặc trường hợp hồ sơ đủ điều kiện tách thửa đất, hợp thửa đất nhưng Giấy chứng nhận đã cấp không có sơ đồ thửa đất hoặc có sơ đồ thửa đất nhưng thiếu kích thước các cạnh hoặc diện tích và kích thước các cạnh không thống nhất thì trong thời hạn 03 ngày làm việc kể từ ngày nhận đủ hồ sơ, Văn phòng đăng ký đất đai, Chi nhánh Văn phòng đăng ký đất trả hồ sơ cho người sử dụng đất và thông báo rõ lý do. b) Trường hợp không thuộc quy định tại điểm a thì trong thời gian 05 ngày làm việc kể từ ngày nhận đủ hồ sơ, Văn phòng đăng ký đất đai, Chi nhánh Văn phòng đăng ký đất đai xác nhận đủ điều kiện tách thửa đất, hợp thửa đất kèm các thông tin thửa đất vào Đơn đề nghị tách thửa đất, hợp thửa đất, đồng thời xác nhận vào Bản vẽ tách thửa đất, hợp thửa đất để hoàn thiện thủ tục đăng ký, cấp Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất đối với các thửa đất sau tách thửa, hợp thửa, trừ trường hợp Bản vẽ tách thửa đất, hợp thửa đất do Văn phòng đăng ký đất đai, Chi nhánh Văn phòng đăng ký đất đai thực hiện. b1) Trường hợp tách thửa đất, hợp thửa đất mà không thay đổi người sử dụng đất thì Văn phòng đăng ký đất đai, Chi nhánh Văn phòng đăng ký đất đai thực hiện việc chỉnh lý, cập nhật biến động vào hồ sơ địa chính, cơ sở dữ liệu đất đai; cấp Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất cho các thửa đất sau khi tách thửa đất, hợp thửa đất; trao Giấy chứng nhận quyền sử dụng đất,…"
+          }
+        ]
+      },
+      {
+        "ma": "1.012787",
+        "ten": "Đăng ký, cấp Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất cho người nhận chuyển nhượng quyền sử dụng đất, quyền sở hữu nhà ở, công trình xây dựng trong dự án bất động sản",
+        "cap": "tỉnh",
+        "co_quan_thuc_hien": "Văn phòng đăng ký đất đai, Chi nhánh Văn phòng đăng ký đất đai",
+        "thoi_han": "trực tuyến 8 ngày làm việc; bưu chính 8 ngày làm việc; trực tiếp 18 ngày làm việc",
+        "ho_so": [
+          "Chứng từ chứng minh việc hoàn thành nghĩa vụ tài chính đối với trường hợp Văn phòng đăng ký đất đai nhận được văn bản của cơ quan có thẩm quyền về việc dự án được điều chỉnh quy hoạch xây dựng chi tiết mà làm phát sinh nghĩa vụ tài chính theo quy định của pháp luật. (bản chính: 1, bản sao: 1)",
+          "Hợp đồng chuyển nhượng quyền sử dụng đất, quyền sở hữu nhà ở, công trình xây dựng, hạng mục công trình xây dựng theo quy định của pháp luật. (bản chính: 1, bản sao: 1)",
+          "Đơn đăng ký biến động đất đai, tài sản gắn liền với đất theo Mẫu số 18 (bản chính: 1, bản sao: 1)",
+          "Văn bản về việc đủ điều kiện được chuyển nhượng cho cá nhân tự xây dựng nhà ở đối với trường hợp chuyển nhượng quyền sử dụng đất đã có hạ tầng kỹ thuật theo quy định của pháp luật về kinh doanh bất động sản (bản chính: 1, bản sao: 1)",
+          "Biên bản bàn giao nhà, đất, công trình xây dựng, hạng mục công trình xây dựng (bản chính: 1, bản sao: 1)",
+          "Giấy chứng nhận đã cấp cho chủ đầu tư dự án. (bản chính: 1, bản sao: 1)",
+          "Văn bản về việc nhà ở, công trình xây dựng đã được nghiệm thu đưa vào khai thác, sử dụng theo quy định của pháp luật về xây dựng đối với trường hợp có nhận chuyển nhượng nhà ở, công trình xây dựng (bản chính: 1, bản sao: 1)",
+          "Giấy chứng nhận đã cấp cho chủ đầu tư dự án (nếu có). (bản chính: 1, bản sao: 1)"
+        ],
+        "cac_buoc": [
+          {
+            "so": 1,
+            "noi_dung": "Người yêu cầu đăng ký nộp hồ sơ đến một trong các địa điểm trên địa bàn cấp tỉnh: Trung tâm Phục vụ hành chính công hoặc Văn phòng đăng ký đất đai hoặc Chi nhánh Văn phòng đăng ký đất đai. Khi nộp hồ sơ, người yêu cầu đăng ký được lựa chọn nộp bản sao giấy tờ và xuất trình bản chính để cán bộ tiếp nhận hồ sơ kiểm tra đối chiếu hoặc nộp bản chính giấy tờ hoặc nộp bản sao giấy tờ đã có công chứng hoặc chứng thực; trường hợp nộp hồ sơ theo hình thức trực tuyến thì hồ sơ nộp phải được số hóa từ bản chính hoặc bản sao giấy tờ đã được công chứng, chứng thực. Trường hợp nộp bản sao hoặc bản số hóa các loại giấy tờ thì khi nhận kết quả giải quyết thủ tục hành chính người yêu cầu đăng ký phải nộp bản chính các giấy tờ thuộc thành phần hồ sơ theo quy định, trừ các giấy tờ là quyết định phê duyệt hoặc quyết định phê duyệt điều chỉnh quy hoạch xây dựng chi tiết, bản đồ điều chỉnh quy hoạch xây dựng chi tiết."
+          },
+          {
+            "so": 2,
+            "noi_dung": "Cơ quan tiếp nhận hồ sơ thực hiện: - Kiểm tra tính đầy đủ của thành phần hồ sơ và cấp Giấy tiếp nhận hồ sơ và hẹn trả kết quả. Trường hợp chưa đầy đủ thành phần hồ sơ thì trả hồ sơ kèm Phiếu yêu cầu bổ sung, hoàn thiện hồ sơ để người yêu cầu đăng ký hoàn thiện, bổ sung theo quy định. - Trường hợp Trung tâm Phục vụ hành chính công tiếp nhận hồ sơ thì chuyển hồ sơ đến Văn phòng đăng ký đất đai, Chi nhánh Văn phòng đăng ký đất đai."
+          },
+          {
+            "so": 3,
+            "noi_dung": "Văn phòng đăng ký đất đai, Chi nhánh Văn phòng đăng ký đất đai thực hiện: - Kiểm tra tính đầy đủ của thành phần hồ sơ. - Trong thời gian không quá 03 ngày làm việc, thông báo cho chủ đầu tư cung cấp các giấy tờ theo quy định đối với trường hợp người nhận chuyển nhượng quyền sử dụng đất, quyền sở hữu nhà ở, công trình xây dựng, hạng mục công trình xây dựng trực tiếp thực hiện thủ tục đăng ký, cấp Giấy chứng nhận mà chủ đầu tư chưa nộp các giấy tờ theo quy định. - Gửi Phiếu chuyển thông tin để xác định nghĩa vụ tài chính về đất đai theo Mẫu số 19 ban hành kèm theo Nghị định số 151/2025/NĐ-CP đến cơ quan thuế để xác định và thông báo nghĩa vụ tài chính cho người nhận chuyển nhượng quyền sử dụng đất, quyền sở hữu nhà ở, công trình xây dựng, hạng mục công trình xây dựng. - Cập nhật, chỉnh lý hồ sơ địa chính, cơ sở dữ liệu đất đai. - Cấp Giấy chứng nhận cho người nhận chuyển nhượng quyền sử dụng đất, quyền sở hữu nhà ở, công trình xây dựng, hạng mục công trình xây dựng; xác nhận thay đổi trên Giấy chứng nhận đã cấp cho chủ đầu tư, trong đó phần diện tích thuộc quyền sử dụng chung với người khác thì được chỉnh lý biến động để chuyển sang hình thức sử dụng chung. - Trao Giấy chứng nhận hoặc chuyển Giấy chứng nhận cho chủ đầu tư dự án để trao cho người được cấp đối với trường hợp chủ đầu tư dự án nộp hồ sơ thực hiện thủ tục."
+          }
+        ]
+      },
+      {
+        "ma": "1.013978",
+        "ten": "Đăng ký đất đai, tài sản gắn liền với đất, cấp Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất lần đầu đối với hộ gia đình, cá nhân, cộng đồng dân cư, người gốc Việt Nam định cư ở nước ngoài",
+        "cap": "xã",
+        "co_quan_thuc_hien": "Chi nhánh Văn phòng đăng ký đất đai, Chủ tịch Ủy ban nhân dân xã, Văn phòng đăng ký đất đai",
+        "thoi_han": "trực tuyến 17 ngày làm việc; bưu chính 20 ngày làm việc; trực tiếp 27 ngày làm việc",
+        "ho_so": [
+          "Giấy tờ về việc chuyển quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất có chữ ký của bên chuyển quyền và bên nhận chuyển quyền đối với trường hợp nhận chuyển quyền sử dụng đất, quyền sở hữu nhà ở, công trình xây dựng mà chưa thực hiện thủ tục chuyển quyền theo quy định của pháp luật (bản ch…",
+          "Chứng từ thực hiện nghĩa vụ tài chính, giấy tờ liên quan đến việc miễn, giảm nghĩa vụ tài chính về đất đai, tài sản gắn liền với đất (nếu có). (bản chính: 1, bản sao: 1)",
+          "Hợp đồng hoặc văn bản thỏa thuận hoặc quyết định của Tòa án nhân dân về việc xác lập quyền đối với thửa đất liền kề kèm theo sơ đồ thể hiện vị trí, kích thước phần diện tích thửa đất liền kề được quyền sử dụng hạn chế đối với trường hợp có đăng ký quyền đối với thửa đất liền kề. (bản chính: 1, bản s…",
+          "Giấy tờ liên quan đến xử phạt vi phạm hành chính trong lĩnh vực đất đai đối với trường hợp có vi phạm hành chính trong lĩnh vực đất đai. (bản chính: 1, bản sao: 1)",
+          "Văn bản xác định các thành viên có chung quyền sử dụng đất của hộ gia đình đang sử dụng đất đối với trường hợp hộ gia đình đang sử dụng đất (bản chính: 1, bản sao: 1)",
+          "Giấy tờ về việc nhận thừa kế quyền sử dụng đất theo quy định của pháp luật về dân sự và giấy tờ về việc chuyển quyền sử dụng đất đối với trường hợp quy định tại khoản 4 Điều 45 Luật Đất đai. (bản chính: 1, bản sao: 1)",
+          "Một trong các loại giấy tờ quy định tại Điều 137, khoản 1, khoản 5 Điều 148, khoản 1, khoản 5 Điều 149 Luật Đất đai, sơ đồ nhà ở, công trình xây dựng (nếu có). Trường hợp thửa đất gốc có giấy tờ về quyền sử dụng đất quy định tại Điều 137 Luật Đất đai mà có phần diện tích đất tăng thêm đã được cấp Gi…",
+          "Văn bản về việc đại diện theo quy định của pháp luật về dân sự đối với trường hợp thực hiện thủ tục đăng ký đất đai, tài sản gắn liền với đất thông qua người đại diện. (bản chính: 1, bản sao: 1)"
+        ],
+        "cac_buoc": [
+          {
+            "so": 1,
+            "noi_dung": "Người yêu cầu đăng ký nộp hồ sơ đến Trung tâm Phục vụ hành chính công. Khi nộp các giấy tờ quy định, người yêu cầu đăng ký được lựa chọn nộp bản sao giấy tờ và xuất trình bản chính để cán bộ tiếp nhận hồ sơ kiểm tra đối chiếu hoặc nộp bản chính giấy tờ hoặc nộp bản sao giấy tờ đã có công chứng hoặc chứng thực theo quy định của pháp luật về công chứng, chứng thực; trường hợp nộp hồ sơ theo hình thức trực tuyến thì hồ sơ nộp phải được số hóa từ bản chính hoặc bản sao giấy tờ đã được công chứng, chứng thực theo quy định của pháp luật. Trường hợp nộp bản sao hoặc bản số hóa các loại giấy tờ thì khi nhận kết quả giải quyết thủ tục hành chính người yêu cầu đăng ký phải nộp bản chính các giấy tờ thuộc thành phần hồ sơ theo quy định."
+          },
+          {
+            "so": 2,
+            "noi_dung": "Cơ quan tiếp nhận hồ sơ thực hiện: - Kiểm tra tính đầy đủ của thành phần hồ sơ và cấp Giấy tiếp nhận hồ sơ và hẹn trả kết quả. Trường hợp chưa đầy đủ thành phần hồ sơ thì trả hồ sơ kèm Phiếu yêu cầu bổ sung, hoàn thiện hồ sơ để người yêu cầu đăng ký hoàn thiện, bổ sung theo quy định. - Chuyển hồ sơ đến Ủy ban nhân dân cấp xã nơi có đất."
+          },
+          {
+            "so": 3,
+            "noi_dung": "3.1. Đối với trường hợp thực hiện thủ tục đăng ký, cấp Giấy chứng nhận thì Ủy ban nhân dân cấp xã tổ chức thực hiện các nội dung sau: a) Trích lục bản đồ địa chính đối với nơi đã có bản đồ địa chính. Đối với nơi chưa có bản đồ địa chính và trong hồ sơ đăng ký, cấp Giấy chứng nhận đã có mảnh trích đo bản đồ địa chính thì kiểm tra, ký xác nhận mảnh trích đo bản đồ địa chính theo quy định, trừ trường hợp mảnh trích đo bản đồ địa chính đã được Ủy ban nhân dân cấp xã xác nhận hoặc Chi nhánh Văn phòng đăng ký đất đai kiểm tra, ký duyệt trước ngày 01 tháng 7 năm 2025; trường hợp trong hồ sơ đăng ký, cấp Giấy chứng nhận chưa có mảnh trích đo bản đồ địa chính thì đề nghị đơn vị đo đạc thực hiện việc trích đo bản đồ địa chính; đơn vị đo đạc có trách nhiệm thực hiện trích đo bản đồ địa chính trong thời gian không quá 05 ngày làm việc kể từ ngày nhận được đề nghị. b) Xác nhận hiện trạng sử dụng đất có hay không có nhà ở, công trình xây dựng; tình trạng tranh chấp đất đai, tài sản gắn liền với đất, việc sử dụng đất ổn định; đối với trường hợp không có giấy tờ về quyền sử dụng đất thì xác nhận thêm nguồn gốc sử dụng đất. c) Kiểm tra sự phù hợp với quy hoạch đối với các trường hợp có yêu cầu phải phù hợp với quy hoạch để cấp Giấy chứng nhận. d) Niêm yết công khai kết quả kiểm tra, rà soát theo Mẫu số 17 ban hành kèm theo Nghị định số 151/2025/NĐ-CP tại trụ sở Ủy ban nhân dân cấp xã, khu dân cư nơi có đất, tài sản gắn liền với đất trong thời gian 15 ngày, đồng thời thực hiện xem xét giải quyết các ý kiến phản ánh về nội dung đã công khai (nếu có). đ) Kiểm tra việc đủ điều kiện hay không đủ điều kiện được cấp Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất theo quy định của pháp luật về đất đai: - Đối với trường hợp không có nhu cầu hoặc không đủ điều kiện cấp G…"
+          }
+        ]
+      },
+      {
+        "ma": "1.012782",
+        "ten": "Đăng ký, cấp Giấy chứng nhận đối với trường hợp cá nhân, hộ gia đình đã được cấp Giấy chứng nhận một phần diện tích vào loại đất ở trước ngày 01 tháng 7 năm 2004, phần diện tích còn lại của thửa đất chưa được cấp Giấy chứng nhận",
+        "cap": "tỉnh",
+        "co_quan_thuc_hien": "Văn phòng đăng ký đất đai, Chi nhánh Văn phòng đăng ký đất đai",
+        "thoi_han": "trực tuyến 20 ngày làm việc; bưu chính 20 ngày làm việc; trực tiếp 30 ngày làm việc",
+        "ho_so": [
+          "Bản gốc Giấy chứng nhận đã cấp. (bản chính: 1, bản sao: 1)",
+          "Đơn đăng ký biến động đất đai, tài sản gắn liền với đất theo Mẫu số 18 (bản chính: 1, bản sao: 1)"
+        ],
+        "cac_buoc": [
+          {
+            "so": 1,
+            "noi_dung": "Người yêu cầu đăng ký nộp hồ sơ đến một trong các cơ quan trên địa bàn cấp tỉnh sau đây: Trung tâm Phục vụ hành chính công hoặc Văn phòng đăng ký đất đai hoặc Chi nhánh Văn phòng đăng ký đất đai. Khi nộp các giấy tờ quy định, người yêu cầu đăng ký được lựa chọn nộp bản sao giấy tờ và xuất trình bản chính để cán bộ tiếp nhận hồ sơ kiểm tra đối chiếu hoặc nộp bản chính giấy tờ hoặc nộp bản sao giấy tờ đã có công chứng hoặc chứng thực theo quy định của pháp luật về công chứng, chứng thực; trường hợp nộp hồ sơ theo hình thức trực tuyến thì hồ sơ nộp phải được số hóa từ bản chính hoặc bản sao giấy tờ đã được công chứng, chứng thực theo quy định của pháp luật. Đối với trường hợp thực hiện xác nhận thay đổi trên Giấy chứng nhận đã cấp thì người yêu cầu đăng ký nộp bản gốc Giấy chứng nhận đã cấp. Trường hợp nộp bản sao hoặc bản số hóa các loại giấy tờ thì khi nhận kết quả giải quyết thủ tục hành chính người yêu cầu đăng ký phải nộp bản chính các giấy tờ thuộc thành phần hồ sơ theo quy định."
+          },
+          {
+            "so": 2,
+            "noi_dung": "Cơ quan tiếp nhận hồ sơ thực hiện: - Kiểm tra tính đầy đủ của thành phần hồ sơ và cấp Giấy tiếp nhận hồ sơ và hẹn trả kết quả. Trường hợp chưa đầy đủ thành phần hồ sơ thì trả hồ sơ kèm Phiếu yêu cầu bổ sung, hoàn thiện hồ sơ để người yêu cầu đăng ký hoàn thiện, bổ sung theo quy định. - Trường hợp Trung tâm Phục vụ hành chính công tiếp nhận hồ sơ thì chuyển hồ sơ đến Văn phòng đăng ký đất đai, Chi nhánh Văn phòng đăng ký đất đai."
+          },
+          {
+            "so": 3,
+            "noi_dung": "a) Đối với trường hợp người sử dụng đất không có giấy tờ về quyền sử dụng đất quy định tại Điều 137 Luật Đất đai hoặc có giấy tờ về quyền sử dụng đất quy định tại Điều 137 Luật Đất đai nhưng không có nhu cầu xác định lại diện tích đất ở thì Văn phòng đăng ký đất đai, Chi nhánh Văn phòng đăng ký đất đai thực hiện: - Lấy ý kiến của Ủy ban nhân dân cấp xã nơi có đất về hiện trạng sử dụng đất, tình trạng tranh chấp đất đai. - Gửi Phiếu chuyển thông tin để xác định nghĩa vụ tài chính về đất đai theo Mẫu số 19 ban hành kèm theo Nghị định số 151/2025/NĐ-CP được sửa đổi, bổ sung tại Nghị định 226/2025/NĐ-CP đến cơ quan thuế để xác định và thông báo nghĩa vụ tài chính cho người sử dụng đất. - Khi có thông tin từ cơ sở dữ liệu được liên thông hoặc chứng từ hoặc giấy tờ chứng minh đã hoàn thành nghĩa vụ tài chính thì thực hiện cấp Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất cho toàn bộ diện tích của thửa đất theo quy định. b) Đối với trường hợp người sử dụng đất có giấy tờ về quyền sử dụng đất quy định tại Điều 137 Luật Đất đai và có nhu cầu xác định lại diện tích đất ở thì Văn phòng đăng ký đất đai, Chi nhánh Văn phòng đăng ký đất đai kiểm tra hồ sơ cấp Giấy chứng nhận trước đây, nếu đủ điều kiện xác định lại diện tích đất ở thì chuyển hồ sơ đến cơ quan có chức năng quản lý đất đai cấp xã nơi có đất để thực hiện các công việc sau: - Xác định diện tích, loại đất theo quy định tại các điểm a, b và c khoản 4 và khoản 6 Điều 141 của Luật Đất đai. - Gửi Phiếu chuyển thông tin để xác định nghĩa vụ tài chính về đất đai theo Mẫu số 19 ban hành kèm theo Nghị định số 151/2025/NĐ-CP được sửa đổi, bổ sung tại Nghị định 226/2025/NĐ-CP đến cơ quan thuế để xác định và thông báo thu nghĩa vụ tài chính cho người sử dụng đất. - Trình Chủ tịch Ủy ban nhân dân cấp xã cấp…"
+          }
+        ]
+      },
+      {
+        "ma": "1.012785",
+        "ten": "Đăng ký, cấp Giấy chứng nhận đối với trường hợp đã chuyển quyền sử dụng đất trước ngày 01 tháng 8 năm 2024 mà bên chuyển quyền đã được cấp Giấy chứng nhận nhưng chưa thực hiện thủ tục chuyển quyền theo quy định",
+        "cap": "tỉnh",
+        "co_quan_thuc_hien": "Văn phòng đăng ký đất đai, Chi nhánh Văn phòng đăng ký đất đai",
+        "thoi_han": "trực tuyến 8 ngày làm việc; bưu chính 18 ngày làm việc; trực tiếp 18 ngày làm việc",
+        "ho_so": [
+          "Đơn đăng ký biến động đất đai, tài sản gắn liền với đất theo Mẫu số 18 (bản chính: 1, bản sao: 1)",
+          "Hợp đồng, văn bản về chuyển quyền sử dụng đất đã lập theo quy định. (bản chính: 1, bản sao: 1)",
+          "Giấy tờ về việc chuyển quyền sử dụng đất có đủ chữ ký của bên chuyển quyền và bên nhận chuyển quyền. (bản chính: 1, bản sao: 1)",
+          "Bản gốc Giấy chứng nhận đã cấp. (bản chính: 1, bản sao: 1)"
+        ],
+        "cac_buoc": [
+          {
+            "so": 1,
+            "noi_dung": "Người yêu cầu đăng ký nộp hồ sơ đến một trong các cơ quan sau trên địa bàn cấp tỉnh: Trung tâm Phục vụ hành chính công hoặc Văn phòng đăng ký đất đai hoặc Chi nhánh Văn phòng đăng ký đất đai. Khi nộp hồ sơ, người yêu cầu đăng ký được lựa chọn nộp bản sao giấy tờ và xuất trình bản chính để cán bộ tiếp nhận hồ sơ kiểm tra đối chiếu hoặc nộp bản chính giấy tờ hoặc nộp bản sao giấy tờ đã có công chứng hoặc chứng thực; trường hợp nộp hồ sơ theo hình thức trực tuyến thì hồ sơ nộp phải được số hóa từ bản chính hoặc bản sao giấy tờ đã được công chứng, chứng thực; Đối với trường hợp thực hiện xác nhận thay đổi trên Giấy chứng nhận đã cấp thì người yêu cầu đăng ký nộp bản gốc Giấy chứng nhận đã cấp. Trường hợp nộp bản sao hoặc bản số hóa các loại giấy tờ thì khi nhận kết quả giải quyết thủ tục hành chính người yêu cầu đăng ký phải nộp bản chính các giấy tờ thuộc thành phần hồ sơ theo quy định."
+          },
+          {
+            "so": 2,
+            "noi_dung": "Cơ quan tiếp nhận hồ sơ có trách nhiệm: - Kiểm tra tính đầy đủ của thành phần hồ sơ và cấp Giấy tiếp nhận hồ sơ và hẹn trả kết quả. Trường hợp chưa đầy đủ thành phần hồ sơ thì trả hồ sơ kèm Phiếu yêu cầu bổ sung, hoàn thiện hồ sơ để người yêu cầu đăng ký hoàn thiện, bổ sung theo quy định. - Trường hợp Trung tâm Phục vụ hành chính công tiếp nhận hồ sơ thì chuyển hồ sơ đến Văn phòng đăng ký đất đai, Chi nhánh Văn phòng đăng ký đất đai."
+          },
+          {
+            "so": 3,
+            "noi_dung": "Văn phòng đăng ký đất đai, Chi nhánh Văn phòng đăng ký đất đai thực hiện các công việc sau: - Thông báo bằng văn bản cho Ủy ban nhân dân cấp xã nơi có đất để niêm yết công khai về việc làm thủ tục cấp Giấy chứng nhận cho người nhận chuyển quyền. - Thông báo bằng văn bản cho bên chuyển quyền về việc làm thủ tục cấp Giấy chứng nhận cho người nhận chuyển quyền. Trường hợp không rõ địa chỉ của người chuyển quyền để thông báo thì thực hiện đăng tin 03 lần trên phương tiện thông tin đại chúng ở địa phương, chi phí đăng tin do người đề nghị cấp Giấy chứng nhận trả. - Sau thời hạn 30 ngày, kể từ ngày có thông báo hoặc đăng tin lần đầu tiên mà không có đơn đề nghị giải quyết tranh chấp thì gửi Phiếu chuyển thông tin để xác định nghĩa vụ tài chính về đất đai theo Mẫu số 19 ban hành kèm theo Nghị định số 151/2025/NĐ-CP được sửa đổi, bổ sung tại Nghị định 226/2025/NĐ-CP; thực hiện cấp Giấy chứng nhận cho bên nhận chuyển quyền; trường hợp bên chuyển quyền không nộp Giấy chứng nhận đã cấp thì thực hiện việc hủy Giấy chứng nhận đã cấp. - Trường hợp có đơn đề nghị giải quyết tranh chấp thì hướng dẫn các bên nộp đơn đến cơ quan nhà nước có thẩm quyền giải quyết tranh chấp theo quy định."
+          }
+        ]
+      }
+    ]
+  },
+  "dau_ra": {
+    "ngu_canh": {
+      "cac_y_hoi": [
+        {
+          "so": 1,
+          "trich": "em tôi phải chuẩn bị hồ sơ theo thủ tục nào?"
+        },
+        {
+          "so": 2,
+          "trich": "Cần những loại giấy tờ gì để thực hiện thủ tục?"
+        },
+        {
+          "so": 3,
+          "trich": "Cơ quan nào có thẩm quyền giải quyết hồ sơ cấp Giấy chứng nhận quyền sử dụng đất trong trường hợp này?"
+        },
+        {
+          "so": 4,
+          "trich": "có bị ảnh hưởng hay liên quan đến quyền thừa kế của các thành viên trong gia đình người hàng xóm hay không?"
+        }
+      ],
+      "su_that_then_chot": [
+        {
+          "y": "đã chuyển quyền từ năm 1999, tức trước ngày 01/8/2024",
+          "trich": "Ngày 4/9/1999, em tôi nhận chuyển nhượng quyền sử dụng 204 m2 đất thổ cư"
+        },
+        {
+          "y": "bên chuyển quyền (hộ gia đình) đã được cấp Giấy chứng nhận",
+          "trich": "Giấy chứng nhận quyền sử dụng đất gốc lại cấp cho Hộ gia đình người hàng xóm đó"
+        },
+        {
+          "y": "người hỏi là bên nhận chuyển quyền, muốn được cấp Giấy chứng nhận cho phần 204 m2",
+          "trich": "em tôi có nhu cầu đăng ký, cấp Giấy chứng nhận quyền sử dụng đất đối với diện tích 204 m2"
+        },
+        {
+          "y": "bên chuyển quyền đã mất",
+          "trich": "Người chuyển nhượng (người hàng xóm) đã qua đời từ lâu."
+        },
+        {
+          "y": "bản gốc Giấy chứng nhận đã được nộp lại khi cấp giấy mới cho người con năm 2006",
+          "trich": "nộp lại bản gốc Giấy chứng nhận quyền sử dụng đất khi UBND cấp huyện cấp Giấy chứng nhận quyền sử dụng đất mới cho người con vào năm 2006"
+        }
+      ],
+      "chi_tiet_khong_dung_de_chon": [
+        {
+          "y": "nhắc năm 1999 chưa có quy định tách thửa chỉ là bối cảnh pháp lý, người hỏi không yêu cầu tách thửa",
+          "trich": "Nhà nước chưa có quy định cụ thể về tách thửa, hợp thửa đất"
+        },
+        {
+          "y": "số nghị định năm 1999 không giúp chọn thủ tục hiện hành",
+          "trich": "Nghị định số 17/1999/NĐ-CP"
+        }
+      ]
+    },
+    "xep_hang": [
+      {
+        "hang": 1,
+        "ma": "1.012785",
+        "do_chac": "trung_binh",
+        "khop": [
+          "tên thủ tục nói đúng tình huống: đã chuyển quyền trước 01/8/2024, bên chuyển quyền đã được cấp Giấy chứng nhận, chưa làm thủ tục chuyển quyền",
+          "Bước 3 có cách xử lý khi bên chuyển quyền không nộp Giấy chứng nhận và khi không rõ địa chỉ bên chuyển quyền"
+        ],
+        "khong_khop_hoac_can_xac_minh": [
+          "hồ sơ yêu cầu nộp bản gốc Giấy chứng nhận đã cấp, trong khi câu hỏi nói bản gốc đã được nộp lại năm 2006"
+        ]
+      },
+      {
+        "hang": 2,
+        "ma": "1.013978",
+        "do_chac": "thap",
+        "khop": [
+          "hồ sơ có giấy tờ chuyển quyền chưa làm thủ tục chuyển quyền"
+        ],
+        "khong_khop_hoac_can_xac_minh": [
+          "đây là thủ tục đăng ký đất đai lần đầu ở cấp xã, trong khi câu hỏi nói thửa đất gốc đã có Giấy chứng nhận",
+          "sẽ lên hạng 1 nếu xác minh được phần 204 m2 chưa có Giấy chứng nhận nào còn hiệu lực"
+        ]
+      },
+      {
+        "hang": 3,
+        "ma": "1.012782",
+        "do_chac": "thap",
+        "khop": [
+          "liên quan đến Giấy chứng nhận đã cấp một phần diện tích"
+        ],
+        "khong_khop_hoac_can_xac_minh": [
+          "dành cho người đã được cấp Giấy chứng nhận một phần; em của người hỏi chưa có Giấy chứng nhận nào"
+        ]
+      },
+      {
+        "hang": 4,
+        "ma": "1.012787",
+        "do_chac": "thap",
+        "khop": [
+          "có nhận chuyển nhượng quyền sử dụng đất"
+        ],
+        "khong_khop_hoac_can_xac_minh": [
+          "chỉ áp dụng cho nhận chuyển nhượng trong dự án bất động sản; đất của người hàng xóm là đất thổ cư của hộ gia đình"
+        ]
+      },
+      {
+        "hang": 5,
+        "ma": "1.012784",
+        "do_chac": "thap",
+        "khop": [
+          "câu hỏi có nhắc đến tách thửa, hợp thửa"
+        ],
+        "khong_khop_hoac_can_xac_minh": [
+          "người hỏi không đề nghị tách hay hợp thửa; hồ sơ của thủ tục này cần đơn đề nghị và bản vẽ tách thửa"
+        ]
+      }
+    ],
+    "quyet_dinh": {
+      "hanh_dong": "tra_loi",
+      "ma": "1.012785",
+      "nhanh": 0,
+      "buoc_hien_tai": 1,
+      "buoc_ke": 2,
+      "giai_thich_buoc": "người hỏi đang chuẩn bị hồ sơ, chưa nộp: đang ở Bước 1 (nộp hồ sơ); bước kế là Bước 2 (cơ quan tiếp nhận kiểm tra hồ sơ)"
+    },
+    "tra_loi": [
+      {
+        "y_hoi": 1,
+        "noi_dung": "Thủ tục phù hợp nhất trong các ứng viên là 1.012785: Đăng ký, cấp Giấy chứng nhận đối với trường hợp đã chuyển quyền sử dụng đất trước ngày 01/8/2024 mà bên chuyển quyền đã được cấp Giấy chứng nhận nhưng chưa thực hiện thủ tục chuyển quyền."
+      },
+      {
+        "y_hoi": 2,
+        "noi_dung": "Hồ sơ theo bản ghi gồm: đơn đăng ký biến động theo Mẫu số 18; hợp đồng, văn bản về chuyển quyền sử dụng đất; giấy tờ chuyển quyền có đủ chữ ký của bên chuyển quyền và bên nhận chuyển quyền; bản gốc Giấy chứng nhận đã cấp. Riêng bản gốc Giấy chứng nhận, Bước 3 có quy định trường hợp bên chuyển quyền không nộp thì thực hiện việc hủy Giấy chứng nhận đã cấp."
+      },
+      {
+        "y_hoi": 3,
+        "noi_dung": "Nộp hồ sơ tại Trung tâm Phục vụ hành chính công hoặc Văn phòng đăng ký đất đai hoặc Chi nhánh Văn phòng đăng ký đất đai trên địa bàn cấp tỉnh; cơ quan thực hiện là Văn phòng đăng ký đất đai, Chi nhánh Văn phòng đăng ký đất đai."
+      },
+      {
+        "y_hoi": 4,
+        "noi_dung": "Bản ghi không có quy định về quyền thừa kế hay về trường hợp bên chuyển quyền đã mất, nên không thể kết luận có bị ảnh hưởng hay không. Bản ghi chỉ cho biết cơ quan thông báo cho bên chuyển quyền (đăng tin 3 lần nếu không rõ địa chỉ) và chờ 30 ngày; nếu có đơn đề nghị giải quyết tranh chấp thì các bên được hướng dẫn nộp đơn đến cơ quan có thẩm quyền. Nên hỏi trực tiếp Văn phòng đăng ký đất đai về trường hợp này."
+      }
+    ],
+    "hint": {
+      "ly_giai": "Hạng 1 là 1.012785 vì ba sự thật then chốt trong câu chuyện khớp trực tiếp với tên thủ tục: chuyển quyền năm 1999 (trước 01/8/2024), bên chuyển quyền là hộ gia đình đã được cấp Giấy chứng nhận, và bên nhận chưa được cấp Giấy chứng nhận. Các thủ tục còn lại bị hạ vì không đúng đối tượng hoặc đúng loại việc: tách thửa không được yêu cầu, thủ tục trong dự án bất động sản không áp dụng cho đất thổ cư của hộ gia đình. Mức chắc chắn chỉ ở mức trung bình vì hồ sơ đòi bản gốc Giấy chứng nhận mà câu hỏi nói bản gốc đã được nộp lại, và 1.013978 là đối thủ gần nhất.",
+      "dan_chung": [
+        {
+          "ma": "1.012785",
+          "truong": "ten",
+          "trich": "đã chuyển quyền sử dụng đất trước ngày 01 tháng 8 năm 2024 mà bên chuyển quyền đã được cấp Giấy chứng nhận nhưng chưa thực hiện thủ tục chuyển quyền theo quy định"
+        },
+        {
+          "ma": "1.012785",
+          "truong": "cac_buoc",
+          "trich": "Thông báo bằng văn bản cho bên chuyển quyền về việc làm thủ tục cấp Giấy chứng nhận cho người nhận chuyển quyền."
+        },
+        {
+          "ma": "1.012785",
+          "truong": "cac_buoc",
+          "trich": "trường hợp bên chuyển quyền không nộp Giấy chứng nhận đã cấp thì thực hiện việc hủy Giấy chứng nhận đã cấp"
+        },
+        {
+          "ma": "1.012785",
+          "truong": "ho_so",
+          "trich": "Bản gốc Giấy chứng nhận đã cấp."
+        },
+        {
+          "ma": "1.012785",
+          "truong": "cac_buoc",
+          "trich": "Trường hợp không rõ địa chỉ của người chuyển quyền để thông báo thì thực hiện đăng tin 03 lần trên phương tiện thông tin đại chúng ở địa phương"
+        },
+        {
+          "ma": "1.013978",
+          "truong": "ten",
+          "trich": "gắn liền với đất lần đầu đối với hộ gia đình, cá nhân, cộng đồng dân cư"
+        },
+        {
+          "ma": "1.012787",
+          "truong": "ten",
+          "trich": "trong dự án bất động sản"
+        },
+        {
+          "ma": "1.012784",
+          "truong": "ten",
+          "trich": "Tách thửa hoặc hợp thửa đất."
+        }
+      ],
+      "luu_y": [
+        "Cần xác minh với Văn phòng đăng ký đất đai: bản gốc Giấy chứng nhận đã nộp lại năm 2006 có làm hồ sơ thiếu mục 'Bản gốc Giấy chứng nhận đã cấp' hay không.",
+        "Nếu xác minh được phần 204 m2 không còn Giấy chứng nhận nào có hiệu lực, thủ tục 1.013978 cần được xem lại.",
+        "Bản ghi không trả lời được câu hỏi về thừa kế; không được suy đoán ngoài bản ghi."
+      ]
+    }
+  }
+}

@@ -1,0 +1,61 @@
+==================================================
+A. PROMPT SINH CÂU HỎI (gọi LLM, mỗi lần một thủ tục)
+==================================================
+
+Bạn viết câu hỏi của người dân cho bộ dữ liệu huấn luyện chatbot dịch vụ công (tiếng Việt).
+
+THỦ TỤC ĐÍCH
+Tên: {ten}
+Danh mục: {danh_muc}
+Các bước:
+{cac_buoc}
+(mỗi dòng: "Bước <số>: <nội dung nguyên văn, không cắt>")
+
+YÊU CẦU
+- Bước mục tiêu: {buoc_muc_tieu}
+- Kiểu câu hỏi: {kieu}   (giá trị "ngan" hoặc "ke_chuyen")
+- Thủ tục gần giống cần phân biệt:
+{thu_tuc_gan_giong}
+(3 tên thủ tục)
+
+Viết đúng 1 câu hỏi như một người dân thật gõ vào chatbot, sao cho người đọc suy ra được:
+(a) họ cần đúng thủ tục đích,
+(b) họ đang ở đúng bước mục tiêu (nội dung bước đó là việc họ vừa làm xong hoặc đang cần làm, tuỳ ngữ cảnh).
+
+Quy tắc:
+- "ngan": 1-2 câu, đời thường, có thể thiếu dấu chấm câu nhưng vẫn có dấu tiếng Việt.
+  "ke_chuyen": 3-7 câu, kể hoàn cảnh cụ thể (nhân vật, thời điểm, việc đã làm) rồi mới hỏi ở cuối.
+- KHÔNG chép nguyên tên thủ tục và KHÔNG nói "bước 2" hay số bước. Chỉ mô tả tình huống, dùng cách nói của người dân.
+- Phải có ít nhất một chi tiết giúp phân biệt với các thủ tục gần giống ở trên.
+- Chỉ dùng thông tin có trong tên thủ tục và nội dung các bước. Không bịa số luật, số tiền, thời hạn cụ thể.
+  Được bịa tên người, địa danh, ngày nếu cần cho câu chuyện.
+
+Chỉ trả về JSON, không giải thích:
+{"id": "{id}", "cau_hoi": "<câu hỏi>"}
+
+
+==================================================
+B. SYSTEM PROMPT CỦA MẪU HUẤN LUYỆN (đi cùng mỗi mẫu)
+==================================================
+
+Bạn chọn thủ tục đúng cho câu hỏi của người dân và bước họ đang cần, chỉ trong các ứng viên được đưa ra. Chỉ trả về JSON: {"hanh_dong": "tra_loi" | "tu_choi", "ma": mã ứng viên hoặc null, "buoc": số bước hoặc null}. Nếu không ứng viên nào phù hợp thì hanh_dong là tu_choi, ma và buoc là null.
+
+
+==================================================
+C. CÁCH LẮP THÀNH MỘT MẪU (không cần LLM)
+==================================================
+
+Thực hiện bởi scripts/xay_dataset.py (giai đoạn "lap"). Ứng viên được chọn SAU khi có câu hỏi.
+
+- user = "CÂU HỎI:" + xuống dòng + câu hỏi, rồi dòng trống, "ỨNG VIÊN:" + các khối ứng viên (4, 6 hoặc 8 khối tuỳ độ khó).
+  Mỗi khối: "[mã] tên" rồi các dòng "B<n>: <nguyên văn bước>", ĐỦ mọi bước, không cắt. Các khối cách nhau một dòng trống. Thứ tự các khối đã xáo.
+- assistant, mẫu có đáp án:
+  {"hanh_dong": "tra_loi", "ma": "<mã đích>", "buoc": <buoc_muc_tieu>}
+- assistant, mẫu không có đáp án (ba kiểu: bỏ thủ tục đích khỏi ứng viên; retriever bỏ sót thủ tục đích; câu hỏi ngoài phạm vi):
+  {"hanh_dong": "tu_choi", "ma": null, "buoc": null}
+- Mẫu vượt giới hạn token thì bớt ứng viên, không cắt nội dung bước.
+
+LƯU Ý VỀ PHẦN A: đây là prompt cũ, giữ lại để so sánh. Script không còn xuất danh sách
+"thủ tục gần giống cần phân biệt" (LLM sinh không được thấy tên thủ tục nhiễu), nên chỗ
+{thu_tuc_gan_giong} không còn dữ liệu để điền. Prompt đang dùng để dán vào chat app nằm ở
+prompts/webchat/ (xem README.md trong đó), gói và đọc kết quả bằng scripts/prompt_webchat.py.

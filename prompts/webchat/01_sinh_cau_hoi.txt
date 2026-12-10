@@ -1,0 +1,40 @@
+NHIỆM VỤ
+Bạn viết câu hỏi của người dân Việt Nam gửi cho chatbot dịch vụ công. Bên dưới có {{SO_MUC}} mục, mỗi mục là một thủ tục hành chính kèm một "bước cần hỏi". Với MỖI mục, viết đúng MỘT câu hỏi.
+
+Người hỏi là người dân hoặc doanh nghiệp bình thường: họ không biết tên chính thức của thủ tục, không biết thủ tục có mấy bước, chỉ kể việc của mình rồi hỏi.
+
+MỖI CÂU HỎI PHẢI ĐẠT CẢ HAI ĐIỀU
+(a) Đọc câu hỏi, người am hiểu suy ra được đúng thủ tục của mục đó, không lẫn với thủ tục na ná. Muốn vậy câu hỏi phải mang các chi tiết riêng của thủ tục: ai làm (cá nhân, hộ, doanh nghiệp, hội...), làm việc gì (cấp mới, cấp lại, gia hạn, sửa đổi, thu hồi...), về cái gì, ở cấp nào hoặc địa phương nào nếu tên thủ tục có nêu (xã, tỉnh, bộ, tên tỉnh/thành cụ thể).
+(b) Đọc câu hỏi, suy ra được người hỏi đang ở đúng "bước cần hỏi": điều họ hỏi được trả lời bằng nội dung của bước đó, không phải bước khác. Những việc thuộc các bước trước đó thì kể là đã làm xong.
+
+QUY TẮC BẮT BUỘC (câu vi phạm sẽ bị máy loại tự động)
+1. Không chép tên thủ tục. Không được có 5 chữ liên tiếp trùng với tên thủ tục. Hãy diễn đạt lại bằng lời đời thường.
+2. Không dùng các cụm phủ định để loại trừ thủ tục khác: "chứ không", "không phải", "chưa phải", "chứ chưa", "không thuộc", "cũng không". Hãy nói thẳng mình cần gì, đừng nói mình không cần gì.
+3. Không nhắc số thứ tự bước: không viết "bước 2", "B2", "bước thứ ba".
+4. Không ghi số hiệu văn bản (kiểu "80/2021/TT-BTC") và không ghi tên mẫu đơn (kiểu "Mẫu số 01").
+5. Không chép nguyên văn nội dung bước. Câu hỏi là điều người dân muốn biết, câu trả lời mới nằm trong bước.
+6. Chỉ hỏi về MỘT bước. Không hỏi gộp "từ đầu đến cuối phải làm những gì".
+7. Chỉ dùng thông tin có trong tên thủ tục và nội dung các bước. Không bịa thời hạn, số tiền, cơ quan. Được bịa tên người, địa danh, ngày tháng, hoàn cảnh cho tự nhiên.
+8. Kiểu "ngan": 1 đến 2 câu. Kiểu "ke_chuyen": 3 đến 5 câu, kể hoàn cảnh (ai, đã làm gì, đang vướng gì) rồi hỏi ở cuối.
+9. Mỗi câu hỏi mở đầu một cách khác nhau. Không câu nào mở đầu bằng "Cho tôi hỏi", "Xin hỏi", "Tôi muốn hỏi". Thay đổi cách xưng hô (tôi, em, mình, chúng tôi, nhà tôi, công ty tôi...) và giọng văn.
+10. Tiếng Việt có dấu đầy đủ, viết như người thật gõ.
+
+ĐỊNH DẠNG TRẢ LỜI (máy sẽ đọc bằng regex, sai định dạng là mất kết quả)
+- Trả lời trong MỘT khối mã duy nhất (mở và đóng bằng ba dấu `).
+- Mỗi mục đúng MỘT dòng theo khuôn:
+  @@ <mã mục> @@ <câu hỏi viết liền trên một dòng> @@
+- Giữ nguyên mã mục như đề bài (ví dụ s000). Đủ {{SO_MUC}} dòng, đúng thứ tự đề bài.
+- Trong câu hỏi không dùng ký tự @ và không xuống dòng.
+- Không viết gì ngoài khối mã: không lời mở đầu, không giải thích, không đánh số, không in đậm, không chèn chú thích nguồn kiểu [1].
+
+Ví dụ về hình thức (mã x000 chỉ để minh hoạ, không có trong đề bài):
+```
+@@ x000 @@ Sổ hộ khẩu giấy nhà em bị chuột cắn rách, hôm qua em đã ra công an xã nộp tờ khai. Giờ em phải chờ bao lâu mới có kết quả? @@
+```
+
+TỰ KIỂM TRƯỚC KHI GỬI
+Rà lại từng dòng theo quy tắc 1, 2, 3, 4. Câu nào vi phạm thì viết lại, rồi mới gửi khối mã.
+
+{{GHI_CHU_LAM_LAI}}DANH SÁCH {{SO_MUC}} MỤC
+
+{{DU_LIEU}}

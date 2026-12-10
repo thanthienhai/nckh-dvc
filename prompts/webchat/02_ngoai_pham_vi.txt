@@ -1,0 +1,31 @@
+NHIỆM VỤ
+Một chatbot dịch vụ công chỉ làm được một việc: khi người dân hỏi về một thủ tục hành chính, nó chỉ ra thủ tục đó và bước người dân đang cần. Bạn hãy viết {{SO_MUC}} câu hỏi mà người dân Việt Nam có thể gửi cho chatbot này nhưng chatbot KHÔNG trả lời được bằng cách chỉ ra một thủ tục và một bước. Các câu này dùng để dạy chatbot biết từ chối.
+
+NĂM LOẠI CÂU (chia đều, mỗi loại {{MOI_LOAI}} câu)
+- quy_dinh_chung : hỏi kiến thức, quy định chung, mức phạt, điều kiện, số liệu, không gắn với việc làm một thủ tục nào. Ví dụ: tuổi nghỉ hưu năm nay là bao nhiêu.
+- phan_anh : chỉ kể bức xúc, phàn nàn, tố thái độ cán bộ, không hỏi cách làm thủ tục nào.
+- tra_cuu_ho_so : hỏi tình trạng một hồ sơ cụ thể của riêng mình (hồ sơ của tôi đến đâu rồi, mã hồ sơ này đã duyệt chưa). Chatbot không xem được hồ sơ cá nhân.
+- khong_lien_quan : chuyện không dính đến cơ quan nhà nước: mua bán, dịch vụ tư nhân, thời tiết, sức khoẻ, học hành, công nghệ, giải trí.
+- tu_van_ca_nhan : nhờ khuyên nên chọn gì, nên làm gì trong hoàn cảnh riêng (nên kiện hay hoà giải, nên mua đất ở đâu), chatbot không được tư vấn.
+
+QUY TẮC BẮT BUỘC (câu vi phạm sẽ bị máy loại tự động)
+1. Câu hỏi KHÔNG được là câu hỏi cách làm một thủ tục hành chính (xin cấp, đăng ký, gia hạn, cấp lại giấy tờ; nộp hồ sơ ở đâu; cần giấy tờ gì; bao lâu có kết quả). Nếu có một thủ tục hành chính trả lời được câu đó thì câu đó sai yêu cầu.
+2. Viết như người thật gõ: đời thường, có hoàn cảnh cụ thể, tiếng Việt có dấu. Dài từ 1 đến 4 câu, xen kẽ câu ngắn và câu kể chuyện.
+3. Không dùng các cụm: "chứ không", "không phải", "chưa phải", "chứ chưa", "không thuộc", "cũng không".
+4. Không ghi số hiệu văn bản (kiểu "100/2019/NĐ-CP"), không viết "bước 1", "bước 2".
+5. Các câu phải khác nhau về chủ đề và cách mở đầu. Không câu nào mở đầu bằng "Cho tôi hỏi", "Xin hỏi", "Tôi muốn hỏi".
+6. Chủ đề ưu tiên cho lượt này: {{CHU_DE}}.
+
+ĐỊNH DẠNG TRẢ LỜI (máy sẽ đọc bằng regex, sai định dạng là mất kết quả)
+- Trả lời trong MỘT khối mã duy nhất (mở và đóng bằng ba dấu `).
+- Mỗi câu đúng MỘT dòng theo khuôn:
+  @@ <mã> @@ <loại> @@ <câu hỏi viết liền trên một dòng> @@
+- Mã chạy liên tục từ {{ID_DAU}} đến {{ID_CUOI}}, mỗi mã dùng đúng một lần.
+- <loại> là đúng một trong năm từ: quy_dinh_chung, phan_anh, tra_cuu_ho_so, khong_lien_quan, tu_van_ca_nhan.
+- Trong câu hỏi không dùng ký tự @ và không xuống dòng.
+- Không viết gì ngoài khối mã: không lời mở đầu, không giải thích, không đánh số, không in đậm, không chèn chú thích nguồn kiểu [1].
+
+Ví dụ về hình thức (mã x000 chỉ để minh hoạ):
+```
+@@ x000 @@ khong_lien_quan @@ Máy giặt nhà mình mới mua ba tháng đã kêu to lắm, mình nên gọi thợ ngoài hay mang ra hãng? @@
+```

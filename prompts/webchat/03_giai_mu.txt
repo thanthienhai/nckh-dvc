@@ -1,0 +1,31 @@
+NHIỆM VỤ
+Bên dưới có {{SO_MUC}} mục. Mỗi mục gồm một câu hỏi của người dân và một danh sách thủ tục hành chính ứng viên. Mỗi ứng viên có dạng "[mã] tên thủ tục" rồi đến các bước "B1: ...", "B2: ...".
+
+Với MỖI mục, hãy quyết định:
+1. Thủ tục nào trong các ứng viên là thủ tục người dân đang hỏi. Nếu không ứng viên nào đúng thì trả lời KHONG.
+2. Người dân đang cần bước nào của thủ tục đó (số sau chữ B). Nếu câu 1 là KHONG thì ghi 0.
+3. Ngoài thủ tục đã chọn, còn ứng viên nào khác cũng khớp với câu hỏi không (tức là chỉ dựa vào câu hỏi thì không đủ căn cứ để loại nó). Ghi các mã đó, cách nhau bằng dấu phẩy. Không có thì ghi KHONG.
+
+CÁCH LÀM
+- Chỉ dựa vào câu hỏi và nội dung ứng viên của chính mục đó. Không dùng ứng viên của mục khác.
+- Đọc hết các ứng viên rồi mới chọn. Vị trí của ứng viên trong danh sách không mang ý nghĩa gì.
+- Chọn KHONG khi câu hỏi nói về việc khác, hoặc khi các ứng viên chỉ na ná mà khác đối tượng, khác loại việc (cấp mới / cấp lại / gia hạn / sửa đổi), khác cấp thẩm quyền hay địa phương so với câu hỏi. Đừng cố chọn cho có.
+- Ở câu 3 hãy thật thà: nếu câu hỏi thiếu chi tiết để phân biệt hai ứng viên thì ghi mã ứng viên còn lại.
+- Chép mã y nguyên như trong ngoặc vuông.
+
+ĐỊNH DẠNG TRẢ LỜI (máy sẽ đọc bằng regex, sai định dạng là mất kết quả)
+- Trả lời trong MỘT khối mã duy nhất (mở và đóng bằng ba dấu `).
+- Mỗi mục đúng MỘT dòng theo khuôn:
+  @@ <mã mục> @@ <mã thủ tục hoặc KHONG> @@ <số bước hoặc 0> @@ <các mã khác cũng khớp hoặc KHONG> @@
+- Giữ nguyên mã mục như đề bài (ví dụ m001). Đủ {{SO_MUC}} dòng, đúng thứ tự đề bài.
+- Không viết gì ngoài khối mã: không lời mở đầu, không giải thích, không đánh số, không in đậm, không chèn chú thích nguồn kiểu [1].
+
+Ví dụ về hình thức (mã x001, x002 chỉ để minh hoạ):
+```
+@@ x001 @@ 1.004222 @@ 3 @@ KHONG @@
+@@ x002 @@ KHONG @@ 0 @@ KHONG @@
+```
+
+DANH SÁCH {{SO_MUC}} MỤC
+
+{{DU_LIEU}}
